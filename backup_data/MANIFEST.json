@@ -1,0 +1,22 @@
+{
+ "zip": "AAN_results_backup.zip",
+ "zip_md5": "f366b5f68dd0bd954f6ae8333279f121",
+ "parts": [
+  {
+   "name": "AAN_results_backup.zip.part01",
+   "bytes": 94371840,
+   "md5": "c6ab57b3424b7265e6ed617873af3b49"
+  },
+  {
+   "name": "AAN_results_backup.zip.part02",
+   "bytes": 94371840,
+   "md5": "1b4454531c782d863777fd8bb7abad73"
+  },
+  {
+   "name": "AAN_results_backup.zip.part03",
+   "bytes": 28600055,
+   "md5": "347456edb5c2d50485299e3fa46e71ae"
+  }
+ ],
+ "n_files": 575
+}
